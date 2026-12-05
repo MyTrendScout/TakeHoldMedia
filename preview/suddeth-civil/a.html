@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suddeth Civil — Sample A · Clean &amp; Modern (design sample)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700&family=Lora:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#153A66; --navy-deep:#0E2A4C; --ink:#14202E; --muted:#5B6877;
+  --line:#DCE2EA; --paper:#F6F7F9; --white:#fff; --note:#B4530A;
+  --serif:"Lora",Georgia,serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --cond:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px)}
+.eyebrow{font-family:var(--cond);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:14px;color:var(--navy)}
+.lede{color:var(--muted);font-size:18px;max-width:640px;margin:14px 0 0}
+section{padding:88px 0}
+.btn{display:inline-block;font-weight:600;font-size:15px;padding:14px 22px;border-radius:4px;text-decoration:none;border:1.5px solid var(--navy);cursor:pointer;font-family:var(--sans)}
+.btn.solid{background:var(--navy);color:#fff}
+.btn.solid:hover{background:var(--navy-deep)}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.light{border-color:#fff;color:#fff}
+.btn.light:hover{background:#fff;color:var(--navy)}
+
+/* mockup notes (for JB, not for the public site) */
+.mockbar{background:#FFF4E5;border-bottom:1px solid #F1D3A8;color:#6B3A07;font-size:13px;padding:8px 0}
+.mockbar .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.mockbar .wrap>span{flex:1 1 280px;min-width:0}
+.mockbar label{cursor:pointer;font-weight:600;white-space:nowrap}
+.note{display:inline-block;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--note);border:1px dashed var(--note);border-radius:3px;padding:2px 6px;margin-top:8px;background:#FFFaf3;text-transform:none}
+body.hide-notes .note{display:none}
+body.hide-notes .ph{outline:none}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.logo svg{width:34px;height:34px;flex:none}
+.logo span{font-family:var(--cond);font-weight:500;font-size:27px;letter-spacing:.14em;white-space:nowrap}
+nav{display:flex;align-items:center;gap:28px}
+nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--ink)}
+nav a:hover{color:var(--navy)}
+nav .btn{padding:10px 16px;color:#fff}
+
+/* hero */
+.hero{padding:76px 0 0;background:linear-gradient(180deg,#fff 0,var(--paper) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,58px)}
+.hero p{font-size:19px;color:var(--muted);max-width:540px;margin:22px 0 30px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.plan{background:var(--navy);border-radius:6px;padding:18px;box-shadow:0 24px 50px -24px rgba(14,42,76,.55)}
+.plan svg{display:block;width:100%;height:auto}
+.plan figcaption{color:#B9C8DB;font-size:12px;margin-top:10px;display:flex;justify-content:space-between;gap:10px;font-family:var(--cond);letter-spacing:.12em;text-transform:uppercase}
+.creds{margin-top:72px;border-top:1px solid var(--line);background:#fff}
+.creds .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.cred{padding:26px 22px;border-left:1px solid var(--line)}
+.cred:first-child{border-left:0;padding-left:0}
+.cred b{display:block;font-family:var(--cond);font-weight:700;font-size:34px;color:var(--navy);letter-spacing:.03em;line-height:1}
+.cred span{display:block;font-size:14px;color:var(--muted);margin-top:8px}
+
+/* intent picker */
+.intent{background:#fff}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}
+.tab{text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:6px;padding:22px;cursor:pointer;font-family:var(--sans);color:var(--ink);transition:.15s}
+.tab small{display:block;font-family:var(--cond);letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted);font-size:13px}
+.tab strong{display:block;font-family:var(--serif);font-weight:500;font-size:21px;margin-top:8px;line-height:1.25}
+.tab:hover{border-color:var(--navy)}
+.tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tab[aria-selected="true"] small{color:#B9C8DB}
+.panel{display:none;margin-top:14px;border:1.5px solid var(--line);border-radius:6px;padding:34px;grid-template-columns:1.2fr .8fr;gap:44px}
+.panel.on{display:grid}
+.panel h3{font-size:26px}
+.panel ul{margin:18px 0 26px;padding:0;list-style:none}
+.panel li{padding:11px 0 11px 28px;border-bottom:1px solid var(--line);position:relative}
+.panel li:before{content:"";position:absolute;left:2px;top:19px;width:10px;height:10px;border:2px solid var(--navy);transform:rotate(45deg)}
+.proof{background:var(--paper);border-radius:6px;padding:24px;align-self:start}
+.proof .eyebrow{font-size:12px}
+.proof h4{font-family:var(--serif);font-weight:500;font-size:20px;margin:8px 0 6px}
+.proof p{margin:0;color:var(--muted);font-size:15px}
+
+/* projects */
+.projects{background:var(--paper)}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+.chip{font:600 14px var(--sans);padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card.hide{display:none}
+.thumb{aspect-ratio:16/9;background:var(--navy);position:relative;overflow:hidden}
+.thumb svg{position:absolute;inset:0;width:100%;height:100%}
+.thumb .tag{position:absolute;left:14px;top:14px;background:#fff;color:var(--navy);font:700 12px var(--cond);letter-spacing:.14em;text-transform:uppercase;padding:5px 9px;border-radius:3px}
+.card .body{padding:22px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:21px}
+.where{color:var(--muted);font-size:14px;margin-top:4px}
+.stats{display:flex;gap:22px;margin:18px 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div b{display:block;font-family:var(--cond);font-size:24px;color:var(--navy);letter-spacing:.03em;line-height:1.1}
+.stats div span{font-size:12px;color:var(--muted)}
+.did{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.did span{font-size:12px;font-weight:500;background:var(--paper);border-radius:3px;padding:4px 8px;color:var(--ink)}
+.card.ask{border-style:dashed;background:transparent;justify-content:center;text-align:center;padding:36px 26px}
+.card.ask h3{font-size:20px}
+.card.ask p{color:var(--muted);font-size:15px;margin:10px 0 18px}
+.empty{display:none;margin-top:26px;padding:28px;border:1.5px dashed var(--line);border-radius:6px;color:var(--muted);background:#fff}
+
+/* map */
+.where-sec .cols{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.places{list-style:none;padding:0;margin:28px 0 0}
+.places li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.places b{font-weight:600}
+.places span{color:var(--muted);font-size:14px;text-align:right}
+.map{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:12px}
+.map svg{width:100%;height:auto;display:block}
+
+/* process */
+.process{background:var(--navy);color:#fff}
+.process .eyebrow{color:#B9C8DB}
+.process .lede{color:#C9D5E4}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid rgba(255,255,255,.25)}
+.step{padding:26px 22px 0 0}
+.step i{font:700 15px var(--cond);letter-spacing:.14em;color:#B9C8DB;font-style:normal}
+.step h3{font-size:22px;margin:10px 0 8px}
+.step p{margin:0;color:#C9D5E4;font-size:15px}
+
+/* about */
+.about .cols{display:grid;grid-template-columns:.75fr 1.25fr;gap:56px;align-items:start}
+.ph{background:repeating-linear-gradient(135deg,#EEF1F5 0 12px,#E4E9EF 12px 24px);border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:14px;padding:20px;outline:1.5px dashed #B8C2CF;outline-offset:-8px}
+.headshot{aspect-ratio:4/5}
+.about h2 small{display:block;font:500 14px var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.about p{font-size:17px;color:#33414F;max-width:620px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin-top:26px;max-width:620px}
+.facts div{padding:13px 0;border-top:1px solid var(--line);font-size:15px}
+.facts div span{display:block;color:var(--muted);font-size:13px}
+.verify{display:inline-block;margin-top:22px;font-weight:600;color:var(--navy)}
+
+/* contact */
+.contact{background:var(--paper)}
+.contact .cols{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px}
+.direct{margin-top:30px;font-size:17px}
+.direct a{display:block;text-decoration:none;font-family:var(--serif);font-size:24px;color:var(--navy);margin-bottom:6px}
+form{background:#fff;border:1px solid var(--line);border-radius:6px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form label{font-size:13px;font-weight:600;display:block}
+form .full{grid-column:1/-1}
+input,select,textarea{width:100%;margin-top:6px;padding:12px;border:1.5px solid var(--line);border-radius:4px;font:15px var(--sans);color:var(--ink);background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy)}
+textarea{min-height:96px;resize:vertical}
+form .btn{border:0;justify-self:start}
+.sent{display:none;grid-column:1/-1;color:var(--navy);font-weight:600}
+
+footer{background:var(--navy-deep);color:#C9D5E4;padding:44px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .logo{color:#fff}
+footer .logo span{font-size:22px}
+
+@media (max-width:900px){
+  section{padding:64px 0}
+  nav a:not(.btn){display:none}
+  .hero-grid,.panel.on,.where-sec .cols,.about .cols,.contact .cols{grid-template-columns:1fr;gap:36px}
+  .creds .wrap{grid-template-columns:1fr 1fr}
+  .cred{border-left:0;border-top:1px solid var(--line);padding-left:0}
+  .cred:nth-child(-n+2){border-top:0}
+  .tabs,.grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .step{padding-bottom:10px}
+  .headshot{max-width:300px}
+}
+@media (max-width:520px){
+  .wrap{padding:0 20px}
+  .logo span{font-size:21px;letter-spacing:.1em}
+  .logo svg{width:28px;height:28px}
+  nav .btn{padding:9px 12px;font-size:14px}
+  .steps,.facts,form{grid-template-columns:1fr}
+  .panel{padding:24px}
+  .stats{gap:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="mockbar" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:8px 20px;font:13px/1.5 Arial,Helvetica,sans-serif"><span><b>Sample A · Clean &amp; Modern</b> — design sample for Suddeth Civil by TakeHold Media. Photos and some wording are placeholders.</span><a href="./" style="font-weight:bold;color:#6B3A07">← Back to all samples</a></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#top" aria-label="Suddeth Civil home">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><ellipse cx="30" cy="30" rx="15" ry="27" transform="rotate(-45 30 30)"/><ellipse cx="70" cy="30" rx="15" ry="27" transform="rotate(45 70 30)"/><ellipse cx="30" cy="70" rx="15" ry="27" transform="rotate(45 30 70)"/><ellipse cx="70" cy="70" rx="15" ry="27" transform="rotate(-45 70 70)"/></g></svg>
+    <span>SUDDETH CIVIL</span>
+  </a>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#about">About</a>
+    <a class="btn solid" href="#contact">Start a project</a>
+  </nav>
+</div></header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Site Planning + Design Consultant · Central Florida</div>
+      <h1 style="margin-top:16px">From raw land to permitted site plan.</h1>
+      <p>Civil engineering for private land development. Due diligence, entitlements, site design and permitting, handled directly by a licensed Professional Engineer from first call to approval.</p>
+      <div class="cta">
+        <a class="btn solid" href="#start">Tell us what you're working on</a>
+        <a class="btn ghost" href="#projects">See projects</a>
+      </div>
+    </div>
+    <figure class="plan" style="margin:0">
+      <svg viewBox="0 0 520 380" role="img" aria-label="Illustrative site plan drawing">
+        <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+        <rect width="520" height="380" fill="url(#g)"/>
+        <g fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round">
+          <path d="M40 46H470L486 300L52 334Z" stroke-dasharray="10 5" stroke-opacity=".7"/>
+          <rect x="96" y="92" width="200" height="118"/>
+          <rect x="96" y="92" width="52" height="38" stroke-opacity=".6"/>
+          <path d="M320 92H440V210H320Z" stroke-opacity=".55" stroke-dasharray="3 4"/>
+          <path d="M96 236H440M96 262H440" stroke-opacity=".8"/>
+          <g stroke-opacity=".5"><path d="M112 236V262M134 236V262M156 236V262M178 236V262M200 236V262M222 236V262M244 236V262M266 236V262M288 236V262M310 236V262M332 236V262M354 236V262M376 236V262M398 236V262M420 236V262"/></g>
+          <path d="M60 300C120 280 180 318 250 300S380 286 470 296" stroke-opacity=".45"/>
+          <path d="M360 290c20-22 70-22 96-4s20 44-10 52-86 0-98-16 0-22 12-32Z" fill="#fff" fill-opacity=".1"/>
+          <path d="M240 334V372M276 332V372" stroke-opacity=".8"/>
+        </g>
+        <g fill="#fff" font-family="Big Shoulders Display,Arial Narrow,sans-serif" font-size="12" letter-spacing="2">
+          <text x="150" y="158">BUILDING</text><text x="340" y="156" fill-opacity=".7">OUTDOOR STORAGE</text>
+          <text x="382" y="322" fill-opacity=".8">STORMWATER</text><text x="286" y="366" fill-opacity=".8">ACCESS</text>
+        </g>
+        <g stroke="#fff" fill="none"><circle cx="470" cy="76" r="14" stroke-opacity=".7"/><path d="M470 86V62M465 70l5-8 5 8" stroke-width="1.5"/></g>
+      </svg>
+      <figcaption><span>Illustrative site plan</span><span>Not a real project</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="creds"><div class="wrap">
+    <div class="cred"><b>PE 84820</b><span>Florida Professional Engineer, active</span></div>
+    <div class="cred"><b>SINCE 2014</b><span>In Central Florida land development</span></div>
+    <div class="cred"><b>3 COUNTIES</b><span>Seminole, Orange and Osceola filings</span></div>
+    <div class="cred"><b>1 ENGINEER</b><span>You work with Tyler, start to finish</span></div>
+  </div></div>
+</div>
+
+<!-- INTENT PICKER -->
+<section class="intent" id="start">
+  <div class="wrap">
+    <div class="eyebrow" id="services">Start here</div>
+    <h2 style="margin-top:10px">Where is your project right now?</h2>
+    <p class="lede">Pick the one that fits. You'll see what we do at that stage and a project where we did it.</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-p="p1"><small>Stage 1</small><strong>I'm looking at a piece of land</strong></button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p2"><small>Stage 2</small><strong>I need approvals from the city or county</strong></button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p3"><small>Stage 3</small><strong>I'm ready for design and permits</strong></button>
+    </div>
+
+    <div class="panel on" id="p1">
+      <div>
+        <h3>Due diligence and feasibility</h3>
+        <p class="lede" style="font-size:16px">Before you close or commit, find out what the site can hold and what it will take to get there.</p>
+        <ul>
+          <li>What the zoning and land use allow today</li>
+          <li>Access, utilities and stormwater: what's there and what's missing</li>
+          <li>A feasibility meeting with city or county staff, with us in the room</li>
+          <li>A plain-English summary of risks, steps and timeline</li>
+        </ul>
+        <a class="btn solid" href="#contact">Send us a parcel ID</a>
+      </div>
+      <aside class="proof">
+        <div class="eyebrow">Where we did this</div>
+        <h4>Three industrial sites, one client</h4>
+        <p>Project feasibility reviews for three downtown-edge parcels with the City of Winter Garden in 2024. All three moved on to formal applications in 2026.</p>
+      </aside>
+    </div>
+
+    <div class="panel" id="p2">
+      <div>
+        <h3>Entitlements</h3>
+        <p class="lede" style="font-size:16px">Getting the right to build what you want: the applications, the staff comments and the public hearings.</p>
+        <ul>
+          <li>Rezoning and planned-development applications</li>
+          <li>Variances and special exceptions</li>
+          <li>Easement and right-of-way vacations</li>
+          <li>Representing you at review committees and board hearings</li>
+        </ul>
+        <a class="btn solid" href="#contact">Talk through your approvals</a>
+      </div>
+      <aside class="proof">
+        <div class="eyebrow">Where we did this</div>
+        <h4>Park Industrial, Winter Garden</h4>
+        <p>A 7.06-acre heavy-industrial site taken through site plan review, a fence variance and a special exception for outdoor storage. The special exception was approved 7–0.</p>
+      </aside>
+    </div>
+
+    <div class="panel" id="p3">
+      <div>
+        <h3>Site design and permitting</h3>
+        <p class="lede" style="font-size:16px">The engineered plan set and the permits that let your contractor break ground.</p>
+        <ul>
+          <li>Site layout, grading and paving</li>
+          <li>Stormwater design and calculations</li>
+          <li>Utility connections</li>
+          <li>Site plan and development permit submittals, through approval</li>
+        </ul>
+        <a class="btn solid" href="#contact">Get a proposal</a>
+      </div>
+      <aside class="proof">
+        <div class="eyebrow">Where we did this</div>
+        <h4>Northport Phase 3, Sanford</h4>
+        <p>A 10.58-acre industrial site with a 34,000 sq ft warehouse and 84,500 sq ft of outdoor storage, through the City of Sanford's development plan process.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="wrap">
+    <div class="head-row">
+      <div>
+        <div class="eyebrow">Projects</div>
+        <h2 style="margin-top:10px">Find a project like yours.</h2>
+      </div>
+      <p class="lede" style="margin:0;max-width:420px;font-size:16px">Filter by what you're building. Every project lists the size, the jurisdiction and exactly what we handled.</p>
+    </div>
+
+    <div class="chips" role="group" aria-label="Filter projects by type">
+      <button class="chip" aria-pressed="true" data-f="all">All</button>
+      <button class="chip" aria-pressed="false" data-f="industrial">Industrial</button>
+      <button class="chip" aria-pressed="false" data-f="commercial">Commercial</button>
+      <button class="chip" aria-pressed="false" data-f="residential">Residential</button>
+    </div>
+
+    <div class="grid" id="grid">
+      <article class="card" data-t="industrial">
+        <div class="thumb"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-opacity=".55"><rect x="40" y="36" width="130" height="70"/><rect x="190" y="36" width="90" height="70" stroke-dasharray="3 4"/><path d="M40 124H280M40 140H280"/><path d="M20 20H300V160H20Z" stroke-dasharray="8 4" stroke-opacity=".35"/></g></svg><span class="tag">Industrial</span></div>
+        <div class="body">
+          <h3>Northport Phase 3</h3>
+          <div class="where">Sanford · Seminole County</div>
+          <div class="stats"><div><b>10.58</b><span>acres</span></div><div><b>34,000</b><span>sq ft warehouse</span></div><div><b>84,500</b><span>sq ft storage yard</span></div></div>
+          <div class="did"><span>Site design</span><span>Development plan</span><span>Permitting</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-t="industrial">
+        <div class="thumb"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-opacity=".55"><rect x="50" y="40" width="70" height="44"/><rect x="134" y="40" width="54" height="44"/><rect x="50" y="100" width="138" height="36" stroke-dasharray="3 4"/><path d="M210 30V150M224 30V150"/><path d="M20 20H300V160H20Z" stroke-dasharray="8 4" stroke-opacity=".35"/></g></svg><span class="tag">Industrial</span></div>
+        <div class="body">
+          <h3>Park Industrial</h3>
+          <div class="where">Winter Garden · Orange County</div>
+          <div class="stats"><div><b>7.06</b><span>acres</span></div><div><b>I-2</b><span>zoning</span></div><div><b>7–0</b><span>board vote</span></div></div>
+          <div class="did"><span>Site plan</span><span>Variance</span><span>Special exception</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-t="industrial">
+        <div class="thumb"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-opacity=".55"><rect x="36" y="34" width="76" height="48"/><rect x="122" y="34" width="76" height="48"/><rect x="208" y="34" width="76" height="48"/><path d="M20 100H300M20 116H300"/><rect x="36" y="128" width="248" height="22" stroke-dasharray="3 4"/></g></svg><span class="tag">Industrial</span></div>
+        <div class="body">
+          <h3>Bay Street &amp; Smith Street sites</h3>
+          <div class="where">Winter Garden · Orange County</div>
+          <div class="stats"><div><b>3</b><span>sites</span></div><div><b>1</b><span>repeat client</span></div><div><b>5</b><span>applications</span></div></div>
+          <div class="did"><span>Feasibility</span><span>Rezoning</span><span>Site plan</span><span>Easement vacation</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-t="commercial">
+        <div class="thumb"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-opacity=".55"><rect x="44" y="34" width="150" height="62"/><rect x="226" y="108" width="54" height="30"/><path d="M44 112H200M44 128H200M44 144H200"/><path d="M0 164H320M300 0V180" stroke-opacity=".8"/></g></svg><span class="tag">Commercial</span></div>
+        <div class="body">
+          <h3>Grocery with fuel canopy</h3>
+          <div class="where">Pleasant Hill Rd · Osceola County</div>
+          <div class="stats"><div><b>±41,000</b><span>sq ft grocer</span></div><div><b>2</b><span>access points</span></div></div>
+          <div class="did"><span>Pre-application</span><span>Site planning</span><span>Access design</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-t="industrial commercial">
+        <div class="thumb"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#fff" stroke-opacity=".55"><rect x="40" y="36" width="60" height="40"/><g><path d="M124 36V150M146 36V150M168 36V150M190 36V150M212 36V150M234 36V150M256 36V150M278 36V150"/></g><path d="M112 36H290V150H112Z"/></g></svg><span class="tag">Industrial</span></div>
+        <div class="body">
+          <h3>Truck parking facility</h3>
+          <div class="where">Poinciana · Osceola County</div>
+          <div class="stats"><div><b>~9,500</b><span>sq ft office warehouse</span></div></div>
+          <div class="did"><span>Pre-application</span><span>Site plan modification</span></div>
+        </div>
+      </article>
+
+      <article class="card ask" data-t="residential">
+        <div>
+          <div class="eyebrow">Residential</div>
+          <h3 style="margin-top:10px">Subdivisions, townhomes and multifamily</h3>
+          <p>Tyler has spent more than a decade on private land development, including single family and multifamily communities.</p>
+          <a class="btn ghost" href="#contact">Ask about residential work</a>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="empty">No projects of this type to show yet.</div>
+  </div>
+</section>
+
+<!-- WHERE -->
+<section class="where-sec">
+  <div class="wrap cols">
+    <div>
+      <div class="eyebrow">Where we work</div>
+      <h2 style="margin-top:10px">We know the reviewers, the codes and the process.</h2>
+      <p class="lede">Based in Winter Springs, with active filings across Greater Orlando.</p>
+      <ul class="places">
+        <li><b>City of Sanford</b><span>Development plans, site plans</span></li>
+        <li><b>City of Winter Garden</b><span>Rezoning, site plans, variances</span></li>
+        <li><b>Osceola County</b><span>Pre-application, site planning</span></li>
+        <li><b>Your jurisdiction</b><span><a href="#contact">Ask us</a></span></li>
+      </ul>
+    </div>
+    <div class="map">
+      <svg viewBox="0 0 520 440" role="img" aria-label="Schematic map of project locations in Central Florida">
+        <rect width="520" height="440" fill="#F6F7F9"/>
+        <g fill="none" stroke="#C7D0DB" stroke-width="2">
+          <path d="M60 400C140 330 190 270 250 220S360 110 440 50"/>
+          <path d="M40 210H480" stroke-dasharray="2 7"/>
+          <path d="M250 30V410" stroke-dasharray="2 7"/>
+        </g>
+        <g fill="#DCE6F0"><ellipse cx="318" cy="92" rx="34" ry="16"/><ellipse cx="118" cy="168" rx="38" ry="22"/><ellipse cx="258" cy="376" rx="40" ry="24"/></g>
+        <g font-family="Inter,sans-serif" font-size="13" fill="#14202E">
+          <g><circle cx="300" cy="62" r="9" fill="#153A66"/><text x="316" y="58" font-weight="600">Sanford</text><text x="316" y="74" fill="#5B6877" font-size="12">Northport Phase 3</text></g>
+          <g><circle cx="322" cy="150" r="6" fill="#fff" stroke="#153A66" stroke-width="3"/><text x="336" y="155" font-weight="600">Winter Springs · office</text></g>
+          <g><circle cx="110" cy="214" r="9" fill="#153A66"/><text x="60" y="244" font-weight="600">Winter Garden</text><text x="60" y="260" fill="#5B6877" font-size="12">Park Industrial · Bay St · Smith St</text></g>
+          <g><circle cx="250" cy="220" r="4" fill="#8A97A6"/><text x="262" y="225" fill="#5B6877">Orlando</text></g>
+          <g><circle cx="238" cy="330" r="9" fill="#153A66"/><text x="254" y="326" font-weight="600">Pleasant Hill Rd</text><text x="254" y="342" fill="#5B6877" font-size="12">Grocery + fuel</text></g>
+          <g><circle cx="176" cy="392" r="9" fill="#153A66"/><text x="60" y="412" font-weight="600">Poinciana</text><text x="60" y="428" fill="#5B6877" font-size="12">Truck parking</text></g>
+        </g>
+        <text x="508" y="430" text-anchor="end" font-family="Inter,sans-serif" font-size="11" fill="#8A97A6">Schematic, not to scale</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2 style="margin-top:10px">Four steps, one point of contact.</h2>
+    <p class="lede">You always know what's been submitted, what the reviewers said and what happens next.</p>
+    <div class="steps">
+      <div class="step"><i>01</i><h3>Look</h3><p>Send a parcel ID or address. We check zoning, access, utilities and drainage.</p></div>
+      <div class="step"><i>02</i><h3>Plan</h3><p>A layout that fits the site and the code, and a clear path to approval.</p></div>
+      <div class="step"><i>03</i><h3>Approve</h3><p>We file, answer staff comments and stand up at the hearings.</p></div>
+      <div class="step"><i>04</i><h3>Permit</h3><p>Engineered plans and permits in hand, ready for your contractor.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap cols">
+    <div class="ph headshot">Professional headshot of Tyler<br>(needed)</div>
+    <div>
+      <div class="eyebrow">About</div>
+      <h2 style="margin-top:10px">Tyler Suddeth, PE<small>President</small></h2>
+      <p style="margin-top:22px">Tyler is a Florida Professional Engineer who has worked in Central Florida land development since 2014. He founded Suddeth Civil in 2023 to give developers, owners and builders something simple: the engineer who answers the phone is the engineer doing the work.</p>
+      <p>His practice covers single family, multifamily, commercial, mixed use and industrial sites, from the first look at a parcel through entitlements, site design and permitting.</p>
+      <div class="facts">
+        <div><span>Licence</span>Florida PE No. 84820</div>
+        <div><span>Licensed</span>2018 · Civil</div>
+        <div><span>Education</span>University of Florida</div>
+        <div><span>Founded Suddeth Civil</span>January 2023</div>
+      </div>
+      <a class="verify" href="https://www.myfloridalicense.com/wl11.asp?mode=0&SID=" target="_blank" rel="noopener">Verify this licence with the State of Florida →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap cols">
+    <div>
+      <div class="eyebrow">Start a project</div>
+      <h2 style="margin-top:10px">Send a parcel. Get a straight answer.</h2>
+      <p class="lede">Tell us where the land is and what you want to build. Tyler replies personally.</p>
+      <div class="direct">
+        <a href="tel:+14074674484">407-467-4484</a>
+        <a href="mailto:tyler@suddethcivil.com">tyler@suddethcivil.com</a>
+        <span style="color:var(--muted);font-size:15px">1135 E State Rd 434, Winter Springs, FL 32708</span>
+      </div>
+    </div>
+    <form id="f" novalidate>
+      <label>Your name<input type="text" autocomplete="off"></label>
+      <label>Email or phone<input type="text" autocomplete="off"></label>
+      <label class="full">Parcel ID or site address<input type="text" placeholder="e.g. 16-19-30-5AC-0000-0760 or a street address" autocomplete="off"></label>
+      <label>What are you building?<select><option>Industrial / warehouse</option><option>Commercial / retail</option><option>Single family</option><option>Multifamily</option><option>Mixed use</option><option>Not sure yet</option></select></label>
+      <label>Where are you now?<select><option>Looking at the land</option><option>Need approvals</option><option>Ready for design and permits</option></select></label>
+      <label class="full">Anything else we should know?<textarea></textarea></label>
+      <button class="btn solid" type="submit">Send to Tyler</button>
+      <div class="sent" id="sent">Sample only. On the live site this would email Tyler.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo" href="#top">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><ellipse cx="30" cy="30" rx="15" ry="27" transform="rotate(-45 30 30)"/><ellipse cx="70" cy="30" rx="15" ry="27" transform="rotate(45 70 30)"/><ellipse cx="30" cy="70" rx="15" ry="27" transform="rotate(45 30 70)"/><ellipse cx="70" cy="70" rx="15" ry="27" transform="rotate(-45 70 70)"/></g></svg>
+    <span>SUDDETH CIVIL</span>
+  </a>
+  <div>Site Planning + Design Consultant · Tyler Suddeth, PE · Florida PE No. 84820</div>
+  <div>© 2026 Suddeth Civil LLC</div>
+</div></footer>
+
+<script>
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===t.dataset.p));
+}));
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));
+  let n=0;
+  document.querySelectorAll('#grid .card').forEach(k=>{
+    const show=c.dataset.f==='all'||k.dataset.t.split(' ').includes(c.dataset.f);
+    k.classList.toggle('hide',!show); if(show)n++;
+  });
+  document.getElementById('empty').style.display=n?'none':'block';
+}));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').style.display='block';});
+</script>
+</body>
+</html>
